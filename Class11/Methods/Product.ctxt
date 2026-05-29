@@ -1,0 +1,10 @@
+#BlueJ class context
+comment0.target=Product
+comment0.text=\r\n\ Write\ a\ description\ of\ class\ Product\ here.\r\n\r\n\ @author\ (your\ name)\r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=
+comment1.target=Product()
+comment2.params=Id\ n\ q\ p
+comment2.target=Product(long,\ java.lang.String,\ int,\ double)
+comment3.params=
+comment3.target=double\ value()
+numComments=4
