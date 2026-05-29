@@ -384,5 +384,5 @@ public class Binary_Conversions
         {
             System.out.println(p+ " in octal is "+ a);
         }
-    }
+    }//Program for all conversions
 }
