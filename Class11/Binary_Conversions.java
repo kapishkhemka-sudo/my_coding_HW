@@ -163,15 +163,13 @@ public class Binary_Conversions
         }
         StringBuffer x=new StringBuffer(r);
         x=x.reverse();
-
+                    r="";
         if(d>1)
         {
-            int l2=b[1].length();
-            double co=a[1]*Math.pow(10,(l2*-1)); 
-            r="";
+            double co=a[1]; 
             for(int i=0;i<3;i++)
             {
-                co*=16;
+                co*=0.16;
                 int k=(int)co;
                 if(k<=9)
                 {
@@ -182,7 +180,12 @@ public class Binary_Conversions
                     r+=((char)(k+55));
                 }
                 co-=k;
+                co*=10;
             }
+        }
+        else
+        {
+            r="0";
         }
         String q=x.toString();
         q=q.concat(".").concat(r);
@@ -280,19 +283,22 @@ public class Binary_Conversions
         }
         StringBuffer x=new StringBuffer(r);
         x=x.reverse();
-
+        r="";
         if(d>1)
         {
-            int l2=b[1].length();
-            double co=a[1]*Math.pow(10,(l2*-1)); 
-            r="";
+            double co=a[1]; 
             for(int i=0;i<3;i++)
             {
-                co*=8;
+                co*=0.8;
                 int k=(int)co;
                 r+=k;
                 co-=k;
+                co*=10;
             }
+        }
+        else
+        {
+            r="0";
         }
         String q=x.toString();
         q=q.concat(".").concat(r);
