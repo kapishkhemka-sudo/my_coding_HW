@@ -1,7 +1,6 @@
 package IPL;
 import java.util.*;
 
-
 /**
  * Write a description of class P5 here.
  *
@@ -13,33 +12,43 @@ public class P5
     public static void main(String[] args)
     {
         Scanner sc=new Scanner (System.in);
-        System.out.println("\f");
-        int a[]=new int[10];
+        String b[]=new String[10];
+        int a[]=new int[10],c=0;
+        System.out.println("\fEnter the team names");
         for(int i=0;i<10;i++)
         {
-            System.out.println("Enter the points gained by team "+(i+1));
-            a[i]=sc.nextInt();
+            b[i]=sc.next();
         }
-        int b[]=new int[10],p=0;
+        for(int i=0;i<10;i++)
+        {
+            System.out.println("Enter the points gained by team "+b[i]);
+            a[i]=sc.nextInt();
+            if(a[i]>=16)
+            {
+                c++;
+            }
+        }
         for(int i=0;i<9;i++)
         {
-            int m=i;
-            for(int j=i+1;j<9;j++)
+            for(int j=0;j<9;j++)
             {
-                if(a[m]>a[m+1])
+                if(a[j]<a[j+1])
                 {
-                    m=j;
+                    int t=a[j];
+                    a[j]=a[j+1];
+                    a[j+1]=t;
+                    String n=b[j];
+                    b[j]=b[j+1];
+                    b[j+1]=n;
                 }
             }
-            int t=a[i];
-            a[i]=a[m];
-            a[m]=t;
-            b[i]=m;
         }
         System.out.println("The points table:-");
         for(int i=0;i<10;i++)
         {
             System.out.println("Team: "+b[i]+" Points: "+a[i]);
         }
+        System.out.println(b[9]+" with "+ a[9]+ " points is the team with most points");
+        System.out.println("No. of teams qualifying for playoffs: "+c);
     }
 }
