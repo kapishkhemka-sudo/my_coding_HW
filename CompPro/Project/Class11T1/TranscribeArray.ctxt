@@ -1,0 +1,10 @@
+#BlueJ class context
+#Thu Aug 13 05:13:55 IST 2026
+comment0.target=TranscribeArray
+comment0.text=\r\n Write a program to create a m x n array and store it's inputed number in a n x m array.\r\n Eample\:\r\n Input\: m\=2,n\=3\r\n        2 7 8\r\n        3 6 5 \r\n Output\: 2 7\r\n         8 3 \r\n         6 5\r\n
+comment1.target=void input()
+comment2.target=void Transcribe()
+comment3.target=void display()
+comment4.params=args
+comment4.target=void main(java.lang.String[])
+numComments=5
